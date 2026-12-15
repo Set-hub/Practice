@@ -4,6 +4,17 @@ public class Employee {
     private String firstName;
     private String lastName;
     private double salary;
+    private static int idGenerator = 1;
+
+    public Employee(){
+        id = idGenerator++;
+    }
+    public Employee(String firstName, String lastName, double salary){
+        id = idGenerator++;
+        setFirstName(firstName);
+        setLastName(lastName);
+        setSalary(salary);
+    }
 
     public int getId() {
         return id;
